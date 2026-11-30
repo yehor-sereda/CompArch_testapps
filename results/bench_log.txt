@@ -1,0 +1,14 @@
+wrote results/bench_gcc_O3_generic.csv
+wrote results/bench_gcc_O3_native.csv
+wrote results/bench_gcc_O3fast_generic.csv
+wrote results/bench_gcc_O3fast_native.csv
+wrote results/bench_clang_O3_generic.csv
+wrote results/bench_clang_O3_native.csv
+wrote results/bench_clang_O3fast_generic.csv
+wrote results/bench_clang_O3fast_native.csv
+wrote results/bench_gcc_O3_native_v2.csv
+wrote results/bench_gcc_O3_native_v4.csv
+wrote results/bench_gcc_O3_native_v6.csv
+wrote results/bench_clang_O3_native_v2.csv
+wrote results/bench_clang_O3_native_v4.csv
+wrote results/bench_clang_O3_native_v6.csv

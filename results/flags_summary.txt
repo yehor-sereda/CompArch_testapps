@@ -1,0 +1,15 @@
+build                       kahan==naive  kahan med u  neum illcond d   test
+                                          (pos+mixed)        median u
+clang_O3_native_assoc          90/90             1.91        1.88e+13   SOME CHECKS FAILED (4 failed checks)
+clang_O3_native_assoconly       0/90             0.39           0.529   ALL OK (0 failed checks)
+clang_O3_native_finite          0/90             0.39           0.529   ALL OK (0 failed checks)
+clang_O3_native_noerrno         0/90             0.39           0.529   ALL OK (0 failed checks)
+clang_O3_native_nsznt           0/90             0.39           0.529   ALL OK (0 failed checks)
+clang_O3_native_recip           0/90             0.39           0.529   ALL OK (0 failed checks)
+gcc_O3_native_assoc             3/90             15.7         6.1e+13   SOME CHECKS FAILED (4 failed checks)
+gcc_O3_native_assocfin         90/90             7.58         6.1e+13   SOME CHECKS FAILED (4 failed checks)
+gcc_O3_native_assoconly         0/90             0.39           0.529   ALL OK (0 failed checks)
+gcc_O3_native_finite            0/90             0.39           0.529   ALL OK (0 failed checks)
+gcc_O3_native_noerrno           0/90             0.39           0.529   ALL OK (0 failed checks)
+gcc_O3_native_nsznt             0/90             0.39           0.529   ALL OK (0 failed checks)
+gcc_O3_native_recip             0/90             0.39           0.529   ALL OK (0 failed checks)

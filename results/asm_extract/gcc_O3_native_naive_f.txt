@@ -1,0 +1,69 @@
+sum_naive_f:
+	endbr64
+	testq	%rsi, %rsi
+	je	.L
+	leaq	-1(%rsi), %rax
+	cmpq	$6, %rax
+	jbe	.L
+	movq	%rsi, %rdx
+	movq	%rdi, %rax
+	vxorps	%xmm0, %xmm0, %xmm0
+	shrq	$3, %rdx
+	salq	$5, %rdx
+	addq	%rdi, %rdx
+	.p2align 6
+	.p2align 4,,10
+	.p2align 3
+.L:
+	vaddss	(%rax), %xmm0, %xmm0
+	addq	$32, %rax
+	vaddss	-28(%rax), %xmm0, %xmm0
+	vaddss	-24(%rax), %xmm0, %xmm0
+	vaddss	-20(%rax), %xmm0, %xmm0
+	vaddss	-16(%rax), %xmm0, %xmm0
+	vaddss	-12(%rax), %xmm0, %xmm0
+	vaddss	-8(%rax), %xmm0, %xmm0
+	vaddss	-4(%rax), %xmm0, %xmm0
+	cmpq	%rdx, %rax
+	jne	.L
+	testb	$7, %sil
+	je	.L
+	movq	%rsi, %rax
+	andq	$-8, %rax
+.L:
+	leaq	1(%rax), %rdx
+	vaddss	(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	leaq	2(%rax), %rdx
+	vaddss	4(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	leaq	3(%rax), %rdx
+	vaddss	8(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	leaq	4(%rax), %rdx
+	vaddss	12(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	leaq	5(%rax), %rdx
+	vaddss	16(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	leaq	6(%rax), %rdx
+	vaddss	20(%rdi,%rax,4), %xmm0, %xmm0
+	cmpq	%rsi, %rdx
+	jnb	.L
+	vaddss	24(%rdi,%rax,4), %xmm0, %xmm0
+	ret
+	.p2align 4,,10
+	.p2align 3
+.L:
+	vxorps	%xmm0, %xmm0, %xmm0
+.L:
+	ret
+.L:
+	xorl	%eax, %eax
+	vxorps	%xmm0, %xmm0, %xmm0
+	jmp	.L

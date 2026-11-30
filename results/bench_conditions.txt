@@ -1,0 +1,7 @@
+AC online:      1
+no_turbo:       1
+max_perf_pct:   100
+EPP cpu2:       performance
+power profile:  performance
+load:           0.70 0.66 0.58 1/1286 54055
+cpu2 MHz under load: 2600

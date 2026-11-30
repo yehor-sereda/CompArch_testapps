@@ -1,0 +1,2 @@
+      1 kernels_impl.h:18:5: remark: vectorized loop (vectorization width: 4, interleaved count: 4) [-Rpass=loop-vectorize]
+      1 kernels_impl.h:18:5: remark: vectorized loop (vectorization width: 8, interleaved count: 4) [-Rpass=loop-vectorize]

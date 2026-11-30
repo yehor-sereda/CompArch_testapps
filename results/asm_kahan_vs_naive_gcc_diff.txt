@@ -1,0 +1,20 @@
+=================== gcc_O3fast_generic f  (< naive | > kahan)
+50d49
+< 	xorl	%eax, %eax
+51a51
+> 	xorl	%eax, %eax
+=================== gcc_O3fast_generic d  (< naive | > kahan)
+37d36
+< 	xorl	%esi, %esi
+38a38
+> 	xorl	%esi, %esi
+=================== gcc_O3fast_native f  (< naive | > kahan)
+71d70
+< 	xorl	%eax, %eax
+72a72
+> 	xorl	%eax, %eax
+=================== gcc_O3fast_native d  (< naive | > kahan)
+53d52
+< 	xorl	%eax, %eax
+54a54
+> 	xorl	%eax, %eax

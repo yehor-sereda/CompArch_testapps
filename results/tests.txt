@@ -1,0 +1,232 @@
+########## build/test_clang_O3fast_generic
+== float ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=0 pairwise=0
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive            68.750
+    naive_multi      40.000
+    kahan            68.750
+    kahan_multi      40.000
+    neumaier         66.250
+    pairwise          1.250
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive         34696.250
+    naive_multi    8672.500
+    kahan         34696.250
+    kahan_multi    8672.500
+    neumaier      34695.000
+    pairwise          5.000
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+SOME CHECKS FAILED (4 failed checks)
+########## build/test_clang_O3fast_native
+== float ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive            16.250
+    naive_multi      40.000
+    kahan            16.250
+    kahan_multi      41.250
+    neumaier         18.750
+    pairwise          0.000
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive          8672.500
+    naive_multi    8672.500
+    kahan          8672.500
+    kahan_multi    8672.500
+    neumaier       8676.250
+    pairwise          1.250
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+SOME CHECKS FAILED (4 failed checks)
+########## build/test_clang_O3_generic
+== float ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive           646.250
+    naive_multi      42.500
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         16.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive        138781.250
+    naive_multi    8668.750
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         21.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+ALL OK (0 failed checks)
+########## build/test_clang_O3_native
+== float ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive           646.250
+    naive_multi      42.500
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         16.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive        138781.250
+    naive_multi    8668.750
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         21.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+ALL OK (0 failed checks)
+########## build/test_gcc_O3fast_generic
+== float ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive           162.500
+    naive_multi      10.000
+    kahan           162.500
+    kahan_multi      40.000
+    neumaier        161.250
+    pairwise          3.750
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive         82883.750
+    naive_multi    5181.250
+    kahan         82883.750
+    kahan_multi    8672.500
+    neumaier      82882.500
+    pairwise          7.500
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+SOME CHECKS FAILED (4 failed checks)
+########## build/test_gcc_O3fast_native
+== float ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive            68.750
+    naive_multi       5.000
+    kahan            68.750
+    kahan_multi      40.000
+    neumaier         67.500
+    pairwise          1.250
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=2 kahan=2 neumaier=0 pairwise=2
+  FAIL  neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive         34696.250
+    naive_multi    2170.000
+    kahan         34696.250
+    kahan_multi    8672.500
+    neumaier      34693.750
+    pairwise          5.000
+  FAIL  kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+SOME CHECKS FAILED (4 failed checks)
+########## build/test_gcc_O3_generic
+== float ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive           646.250
+    naive_multi      42.500
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         16.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive        138781.250
+    naive_multi    8668.750
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         21.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+ALL OK (0 failed checks)
+########## build/test_gcc_O3_native
+== float ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^12 x 0.1]  rel.error in units of u:
+    naive           646.250
+    naive_multi      42.500
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         16.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+== double ==
+  [cancel] exact=2  naive=0 kahan=0 neumaier=2 pairwise=0
+  OK    neumaier gives 2 on {1,BIG,1,-BIG}
+  [2^20 x 0.1]  rel.error in units of u:
+    naive        138781.250
+    naive_multi    8668.750
+    kahan             0.000
+    kahan_multi       0.000
+    neumaier          0.000
+    pairwise         21.250
+  OK    kahan, kahan_multi, neumaier within 8u
+  OK    naive is visibly worse than 8u (sanity of the test)
+  OK    all kernels agree with long double reference for n in {0,1,2,7,17,100,1003}
+
+ALL OK (0 failed checks)

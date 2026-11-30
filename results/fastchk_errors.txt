@@ -1,0 +1,11 @@
+build                  dt            naive med/max     naive_multi med/max           kahan med/max     kahan_multi med/max
+clang_O3fast_generic   f          7.13/228                2.48/152                7.13/228                2.52/173        
+clang_O3fast_generic   d          7.77/184                2.86/45                 7.77/184                3.96/45         
+clang_O3fast_native    f          1.63/61.2               2.48/152                1.63/61.2               2.47/169        
+clang_O3fast_native    d          3.21/43.2               2.86/45                 3.21/43.2               3.21/43.2       
+gcc_O3_native          f          15.1/377                2.21/169                0.39/9.02              0.471/7.54       
+gcc_O3_native          d          18.1/173                2.21/45                0.388/0.769             0.505/1.27       
+gcc_O3fast_generic     f          4.19/217               0.912/113                4.19/217                2.48/169        
+gcc_O3fast_generic     d           7.6/204                2.26/23                  7.6/204                2.98/43.2       
+gcc_O3fast_native      f          7.13/228                1.33/78.5               7.13/228                2.48/152        
+gcc_O3fast_native      d          7.77/184                1.15/34.9               7.77/184                3.21/43.2       

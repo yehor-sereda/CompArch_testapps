@@ -1,0 +1,8 @@
+build/reports/clang_O3fast_generic.txt   vectorized_loop=12   missed=22
+build/reports/clang_O3fast_native.txt    vectorized_loop=12   missed=22
+build/reports/clang_O3_generic.txt       vectorized_loop=4    missed=30
+build/reports/clang_O3_native.txt        vectorized_loop=4    missed=30
+build/reports/gcc_O3fast_generic.txt     vectorized_loop=38   missed=54
+build/reports/gcc_O3fast_native.txt      vectorized_loop=54   missed=54
+build/reports/gcc_O3_generic.txt         vectorized_loop=57   missed=78
+build/reports/gcc_O3_native.txt          vectorized_loop=61   missed=84

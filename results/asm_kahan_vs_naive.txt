@@ -1,0 +1,8 @@
+gcc_O3fast_generic f: naive vs kahan -> DIFFERENT
+gcc_O3fast_generic d: naive vs kahan -> DIFFERENT
+gcc_O3fast_native f: naive vs kahan -> DIFFERENT
+gcc_O3fast_native d: naive vs kahan -> DIFFERENT
+clang_O3fast_generic f: naive vs kahan -> IDENTICAL
+clang_O3fast_generic d: naive vs kahan -> IDENTICAL
+clang_O3fast_native f: naive vs kahan -> IDENTICAL
+clang_O3fast_native d: naive vs kahan -> IDENTICAL

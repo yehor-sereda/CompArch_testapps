@@ -1,0 +1,6 @@
+smoke,d,positive,1000,0,kahan,0.188178,1,1
+smoke,d,positive,1000,0,neumaier,0.188178,1,1
+smoke,d,positive,1000,1,kahan,0.234707,1,1
+smoke,d,positive,1000,1,neumaier,0.234707,1,1
+smoke,d,positive,1000,2,kahan,0.36882,1,1
+smoke,d,positive,1000,2,neumaier,0.36882,1,1

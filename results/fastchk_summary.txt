@@ -1,0 +1,5 @@
+clang_O3fast_generic   kahan==naive  90/90   kahan_multi==naive_multi  40/90
+clang_O3fast_native    kahan==naive  90/90   kahan_multi==naive_multi  35/90
+gcc_O3_native          kahan==naive   0/90   kahan_multi==naive_multi  12/90
+gcc_O3fast_generic     kahan==naive  90/90   kahan_multi==naive_multi  11/90
+gcc_O3fast_native      kahan==naive  90/90   kahan_multi==naive_multi   9/90

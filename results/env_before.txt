@@ -1,0 +1,35 @@
+== date
+Mon Nov 30 12:30:19 PM CET 2026
+== uptime/load
+ 12:30:19 up  1:09,  1 user,  load average: 0.69, 0.39, 0.28
+== memory
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       1.9Gi        10Gi       389Mi       2.7Gi        12Gi
+Swap:          4.0Gi          0B       4.0Gi
+== governor (count)
+     16 performance
+== no_turbo
+1
+== power profile
+performance
+== AC
+1
+== temps
+acpitz 52C
+acpitz 52C
+TCPU_PCI 52C
+x86_pkg_temp 51C
+iwlwifi_1 41C
+== top CPU consumers
+%CPU %MEM COMMAND
+ 3.9  2.1 gnome-shell
+ 1.2  0.0 nv_queue
+ 0.2  0.0 kworker/u64:0-events_power_efficient
+ 0.2  0.0 kworker/u64:2-flush-259:0
+ 0.2  0.0 nvidia-modeset/kthread_q
+ 0.2  0.0 nvidia-powerd
+ 0.1  1.1 ptyxis
+== kernel/compilers
+7.0.0-44-generic
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Ubuntu clang version 21.1.8 (6ubuntu1)

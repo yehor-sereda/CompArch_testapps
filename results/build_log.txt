@@ -1,0 +1,8 @@
+built gcc_O3_generic
+built gcc_O3_native
+built gcc_O3fast_generic
+built gcc_O3fast_native
+built clang_O3_generic
+built clang_O3_native
+built clang_O3fast_generic
+built clang_O3fast_native
